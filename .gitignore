@@ -1,0 +1,12 @@
+# Binaires et objets
+bin/
+src/*.o
+
+# Logs (ne pas exposer tes tests locaux)
+*.log
+/var/log/shadow-watcher.log
+
+# Fichiers d'IDE
+.vscode/
+.idea/
+.DS_Store
